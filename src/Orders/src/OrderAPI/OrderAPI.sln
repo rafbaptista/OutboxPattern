@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderWebAPI", "OrderWebAPI.csproj", "{418EF266-AB1B-4E0F-854E-1D8A8C28E9ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{418EF266-AB1B-4E0F-854E-1D8A8C28E9ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{418EF266-AB1B-4E0F-854E-1D8A8C28E9ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{418EF266-AB1B-4E0F-854E-1D8A8C28E9ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{418EF266-AB1B-4E0F-854E-1D8A8C28E9ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8C02E9B-3881-4B66-88B5-DAB62D7DC5D1}
+	EndGlobalSection
+EndGlobal

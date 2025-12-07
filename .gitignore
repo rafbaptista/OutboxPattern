@@ -1,0 +1,69 @@
+## Editor / IDE
+.vs/
+.vscode/
+.idea/
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+## Logs
+*.log
+TestResults/
+
+## Debug / profiling
+*.pdb
+*.mdb
+*.log
+*.trace
+
+## Test coverage
+coverage*/
+*.coverage
+*.coveragexml
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Secrets / local settings
+secrets.json
+local.settings.json
+.env
+
+## Tools
+.dotnet-watch/
+/.vs/launch.vs.json
+
+## Docker / Compose local overrides
+docker-compose.override.yml
+**/docker-compose.override.yml
+
+## LocalStack data (if created locally)
+localstack/
+
+## Visual Studio Code workspace storage
+*.code-workspace
+
+## Rider
+*.DotSettings.user
+
+## Misc
+*.tmp
+*.temp
